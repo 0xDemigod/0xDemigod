@@ -1,4 +1,4 @@
-<img src="./mark.svg" width="460" alt="DEMIGOD">
+<img src="./mark.svg" width="840" alt="DEMIGOD">
 
 **[OmitMeter](https://github.com/0xDemigod/OmitMeter)** checks staged imports for files you forgot to add. [Run the example](https://github.com/0xDemigod/OmitMeter/blob/main/docs/try-it.md#new-module).
 
