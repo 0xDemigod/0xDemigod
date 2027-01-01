@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="38" viewBox="0 0 216 38">
+  <title>Demigod</title>
+  <g fill="#c52238">
+    <path d="M1 15Q4 -2 17 10L20 2L23 10Q36 -2 39 15Q32 6 29 18L20 15L11 18Q8 6 1 15Z"/>
+    <path d="M9 19L19 22L17 24L12 22L13 28ZM31 19L21 22L23 24L28 22L27 28ZM13 26L20 30L27 26L20 36Z"/>
+    <circle cx="2" cy="17" r="1.5"/><circle cx="38" cy="17" r="1.5"/>
+  </g>
+  <g fill="none" stroke="#c52238" stroke-width="2.5" transform="translate(56 11)">
+    <path d="M0 0H7L12 4V12L7 16H0ZM35 0H24V16H35M24 8H33M47 17V0L54 10L61 0V17M75 -1V17M101 3L98 0H91L88 3V13L91 16H101V9H96M116 0H123L126 3V13L123 16H116L113 13V3ZM139 0H146L151 4V12L146 16H139Z"/>
+  </g>
+</svg>
