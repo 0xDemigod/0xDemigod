@@ -1,6 +1,6 @@
 <img src="./mark.svg" width="840" alt="DEMIGOD">
 
-**[OmitMeter](https://github.com/0xDemigod/OmitMeter)** · [Try it](https://github.com/0xDemigod/OmitMeter/blob/main/docs/try-it.md#new-module) · [Results and limits](https://github.com/0xDemigod/OmitMeter/blob/main/RESULTS.md)
+**[OmitMeter](https://github.com/0xDemigod/OmitMeter)** · [See it work](https://0xdemigod.github.io/OmitMeter/) · [Run locally](https://github.com/0xDemigod/OmitMeter/blob/main/docs/try-it.md#new-module) · [Results and limits](https://github.com/0xDemigod/OmitMeter/blob/main/RESULTS.md)
 
 `cart.py` imports `totals.py`. Both files are on your machine. Only one is staged.
 
