@@ -1,30 +1,14 @@
-![DEMIGOD](./demigod.png)
+<img width="100%" src="./demigod.png" alt="DEMIGOD">
+
+<a href="https://github.com/0xDemigod/OmitMeter"><img width="100%" src="./omitmeter.svg" alt="OmitMeter checks staged Python, JavaScript and TypeScript imports. Here shop/cart.py imports shop/totals.py, which is untracked."></a>
 
 <p align="center">
-  <a href="https://github.com/0xDemigod/OmitMeter"><strong>OmitMeter</strong></a> &nbsp; / &nbsp;
-  <a href="#patches">Patches</a> &nbsp; / &nbsp;
-  <a href="https://github.com/pulls?q=is%3Apr+author%3A0xDemigod+is%3Amerged+-user%3A0xDemigod">Merge log</a>
+  <a href="https://github.com/0xDemigod/OmitMeter">Source</a> &nbsp; / &nbsp; <a href="https://github.com/0xDemigod/OmitMeter/blob/main/docs/try-it.md#new-module">Run the example</a> &nbsp; / &nbsp; <a href="https://github.com/0xDemigod/OmitMeter/blob/main/RESULTS.md">Results and limits</a>
 </p>
 
-### OmitMeter
+<a href="https://github.com/pulls?q=is%3Apr+author%3A0xDemigod+is%3Amerged+-user%3A0xDemigod"><img width="100%" src="./merged.svg" alt="View all merged pull requests"></a>
 
-A clean checkout doesn't get your untracked files.
-
-```diff
-  shop/cart.py:1    from .totals import subtotal
-- shop/totals.py    missing from the commit
-+ git add shop/totals.py
-```
-
-Local pre-commit checks for Python, JavaScript and TypeScript. Reads the Git index. Never runs the project.
-
-[Source](https://github.com/0xDemigod/OmitMeter) · [Reproduce the miss](https://github.com/0xDemigod/OmitMeter/blob/main/docs/try-it.md#new-module) · [Benchmarks & blind spots](https://github.com/0xDemigod/OmitMeter/blob/main/RESULTS.md)
-
-### Patches
-
-| Merged | Before | After |
-| :--- | :--- | :--- |
-| [co-op #838](https://github.com/LeoBernazzoli/co-op/pull/838) | A cold start could record a decision against an empty graph. | Wait for the first scan. Record nothing on timeout. |
-| [SaveWise #19](https://github.com/EricJunior1/savewise-statement-importer/pull/19) | Two `Amount` columns. The first won silently. | Require an explicit column. Keep row data out of errors. |
-| [Visum #1419](https://github.com/human-in-command/visum/pull/1419) | Searching for `プロジェクト` missed `ﾌﾟﾛｼﾞｪｸﾄ`. | Match both forms. Preserve the original text. |
-| [CloudEmu #2444](https://github.com/stackshy/cloudemu/pull/2444) | A single Azure Tables page returned 1,001 rows. | Cap it at 1,000. Resume at the next match. |
+<p align="center">
+  <a href="https://github.com/LeoBernazzoli/co-op/pull/848"><img width="49%" src="./coop.svg" alt="co-op #848: Rust tests under src now resolve modules in the parent crate."></a> <a href="https://github.com/stackshy/cloudemu/pull/2444"><img width="49%" src="./cloudemu.svg" alt="CloudEmu #2444: Azure Tables caps pages at 1,000 rows and resumes at the next match."></a><br>
+  <a href="https://github.com/human-in-command/visum/pull/1419"><img width="49%" src="./visum.svg" alt="Visum #1419: Search matches both widths of katakana. Stored text stays intact."></a> <a href="https://github.com/EricJunior1/savewise-statement-importer/pull/19"><img width="49%" src="./savewise.svg" alt="SaveWise #19: Two Amount columns used to pass silently. Now you choose which one."></a>
+</p>
